@@ -9,6 +9,7 @@ attrs==26.1.0
 certifi==2026.11.20
 charset-normalizer==3.5.3
 click==8.5.1
+croniter==7.0.0
 detect-installer==0.2.1
 distro==1.9.0
 dnspython==2.9.2
@@ -76,16 +77,19 @@ pydantic-settings==2.16.3
 pydantic_core==2.50.5
 Pygments==2.21.0
 pypdf==7.2.0
+python-dateutil==4.0.0
 python-dotenv==1.2.4
 python-multipart==0.0.34
 PyYAML==6.0.4
 qdrant-client==1.15.1
+redis==8.2.0
 regex==2026.11.25
 requests==2.34.2
 requests-toolbelt==1.0.0
 rich==15.0.0
 rich-toolkit==0.20.6
 rignore==0.8.1
+rq==3.0.1
 safetensors==0.8.0
 sentry-sdk==3.0.2
 shellingham==1.5.4
@@ -104,6 +108,7 @@ truststore==0.10.5
 typer==0.29.3
 typing-inspection==0.4.5
 typing_extensions==4.16.0
+tzdata==2026.6
 urllib3==2.8.0
 uuid_utils==0.20.0
 uvicorn==0.55.0
